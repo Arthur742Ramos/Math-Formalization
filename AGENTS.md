@@ -71,6 +71,11 @@ dependencies and concurrent work. Read more specific instructions and relevant
 
 ## Audit statements and proof contracts
 
+- Use [lean-theorem-audit](.agents/skills/lean-theorem-audit/SKILL.md) for new or
+  materially changed Lean theorem statements, headline claims backed by Lean, and
+  reviews of formal theorem correctness.
+  Apply all package-specific and local validation gates.
+
 - Match every README and metadata mathematical claim to exact binders,
   hypotheses and definitions. Check quantifiers, universes, vacuity, empty versus
   nonempty index types, integrability, pointwise versus almost-everywhere claims,
